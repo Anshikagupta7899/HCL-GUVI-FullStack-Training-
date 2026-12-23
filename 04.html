@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        document.write("taking radius")
+        function takeradius(){
+            r = prompt("enter radius")
+        }
+        document.write("calculating area")
+        function area(radius){
+            return 3.14*radius*radius;
+        }
+        document.write("calculating circumference")
+        function circumference(radius){
+            return 2*3.14*radius;
+        }
+        document.write("returning output")
+        ar = area(takeradius)
+        circum = circumference(r)
+        document.write("area is :"+ar)
+        document.write("<br> circumference is :" + circum)
+
+        r = prompt("Enter radius")
+        ar = area(takeradius)
+        circum = circumference(r)
+        document.write("<br>area is :"+ar)
+        document.write("<br> circumference is :" + circum)
+    </script>
+</body>
+</html>

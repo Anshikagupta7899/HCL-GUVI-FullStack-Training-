@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        roll = prompt("Enter roll no:")
+        name = prompt("Enter your name")
+        Sub1 = prompt("Enter your marks for subject 1")
+        Sub2 = prompt("Enter your marks for subject 2")
+        Sub3 = prompt("Enter your marks for subject 3")
+
+        document.write("<div style = 'border : solid blue ; width : 30% ; margin-left : 350pt; margin-top : 100pt; padding : 40pt; background-color : pink'>")
+        document.write("RESULT")
+        document.write("Roll No : " +roll);
+        document.write("Name : "+name);
+        document.write("Subject 1 : "+Sub1);
+        document.write("Subject 2 : "+Sub2);
+        document.write("Subject 3 : "+Sub3);
+
+
+
+
+        function avg(sub1 , sub2 , sub3){
+            average = (sub1 + sub2 + sub3)/3;
+            if(average <= 100 && average >= 75){
+                document.write("Distinction");
+            }else if(average <= 74 && average >= 60){
+                document.write("Grade : A");
+            }else if(average <= 59 && average >= 50){
+                document.write("Grade : B");
+            }else if(average <= 49 && average >=35){
+                document.write("Grade : C");
+            }else{
+                document.write("Fail");
+            }
+        }
+        avg(Sub1 , Sub2 ,Sub3);
+
+    
+
+    </script>
+</body>
+</html>
