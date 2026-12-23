@@ -32,6 +32,3 @@ git branch -M main
 git remote add origin YOUR_GITHUB_REPOSITORY_URL
 git push -u origin main
 ```
-
-## Hosting
-You can deploy this static website using GitHub Pages or Netlify. See `DOCUMENTATION.md` for a checklist.
