@@ -20,15 +20,6 @@ A multi-page college festival website built with HTML5, CSS3 and vanilla JavaScr
 
 No build tools or package installation are required.
 
-## Important demo limitations
-The registration and contact forms currently run only in the browser. They do not save data or send emails. A backend/API and database are required for real submissions. Replace the sample college details, dates, contact details and gallery visuals before publishing.
 
-## Suggested GitHub commands
-```bash
-git init
-git add .
-git commit -m "Build responsive college event portal"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-```
+
+
